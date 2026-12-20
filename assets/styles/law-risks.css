@@ -1,0 +1,133 @@
+.law-risks {
+    display: flex;
+    align-items: center;
+    gap: 50px; /* Visual estimation from screenshot */
+    padding: 50px 0;
+}
+
+.law-risks__image {
+    flex-shrink: 0;
+}
+
+.law-risks__image > .mobile {
+    display: none;
+}
+
+.law-risks__content {
+    text-align: left;
+}
+
+.law-risks__content h2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+}
+
+.law-risks__content p {
+    font-size: 18px;
+    color: var(--text-color);
+    line-height: 22px;
+}
+.law-risks__content p > span {
+    white-space: nowrap;
+}
+
+.law-risks__content p > b {
+    font-weight: bold;
+    color: #F44538;
+}
+
+
+.law-risks__content p.law-risks__call-to-action {
+    margin-top: 32px;
+    font-size: 28px;
+    color: #414141;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 1160px) {
+    .law-risks {
+        gap: 32px;
+    }
+    .law-risks__image {
+        max-width: 290px;
+        width: 100%;
+    }
+    .law-risks__image > img {
+        width: 100%;
+        object-fit: cover;
+    }
+    .law-risks__content h2 {
+        font-size: 28px;
+        margin-bottom: 38px;
+    }
+    .law-risks__content p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .law-risks__content p.law-risks__call-to-action {
+        font-size: 22px;
+        margin-top: 44px;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .law-risks {
+        padding: 100px 0;
+    }
+    .law-risks__image {
+        max-width: 213px;
+        height: 249px;
+        width: 100%;
+    }
+    .law-risks__image > img {
+        overflow: hidden;
+        height: 100%;
+        border-radius: 10px;
+    }
+    .law-risks__content h2 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    .law-risks__content p.law-risks__call-to-action {
+        font-size: 17px;
+        margin-top: 18px;
+    }
+}
+
+@media screen and (max-width: 560px) {
+    .law-risks {
+        flex-direction: column;
+        gap: 16px;
+        padding: 64px 0 70px;
+    }
+    .law-risks__image {
+        max-width: unset;
+        width: 100%;
+        height: 157px;
+    }
+    .law-risks__image > img {
+        width: 100%;
+        object-fit: cover;
+    }
+    .law-risks__image > .desktop {
+        display: none;
+    }
+    .law-risks__image > .mobile {
+        display: block;
+    }
+    .law-risks__content h2 {
+        font-size: 18px;
+        margin-bottom: 22px;
+    }
+    .law-risks__content p {
+        font-size: 16px;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+    .law-risks__content p.law-risks__call-to-action {
+        font-size: 18px;
+        margin-top: unset;
+    }
+}

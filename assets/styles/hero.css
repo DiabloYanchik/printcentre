@@ -1,0 +1,438 @@
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__burger {
+     display: none;
+}
+
+.header .header__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header .header__logo > img {
+    width: 152px;
+    object-fit: cover;
+}
+
+.header .header__logo > p {
+    font-size: 18px;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-left: 1px solid #fff;
+    text-transform: uppercase;
+}
+
+.header__nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.header__nav ul li {
+    overflow: hidden;
+}
+
+.header__nav a {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 16px;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.header__nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease-out;
+}
+
+.header__nav a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.hero {
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    color: #fff;
+}
+
+.hero .wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    width: 100%;
+    height: 100%;
+}
+
+.hero__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero__background #background-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(2px);
+}
+
+.hero__background .shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(65, 65, 65, 0.70);
+}
+
+.hero__background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero__title h1 {
+    font-size: 45px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+    line-height: 1.2;
+}
+.hero__title h1 > span {
+    white-space: nowrap;
+}
+
+.hero__title p {
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 16px;
+    line-height: 1.3;
+    
+}
+
+.hero__links {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.hero__links .btn {
+    padding: 13px 40px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    background-color: var(--accent-color);
+    font-size: 18px;
+    color: var(--white-color);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.30);
+}
+
+.hero__links .btn:hover {
+    background-color: var(--accent-hover-color);
+}
+
+.hero__links .link{
+    color: #fff;
+    text-decoration: underline;
+    font-size: 18px;
+}
+.btn_zay {
+    padding: 13px 70px; /* было 40px — сделал шире */
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    background-color: var(--accent-color);
+    font-size: 18px;
+    color: var(--white-color);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.30);
+    min-width: 280px; /* дополнительно фиксирует минимальную ширину */
+}
+
+
+.hero__promo {
+    position: absolute;
+    bottom: 50px;
+    right: 200px;
+    width: 180px;
+    border-left: 2px solid #fff;
+    padding-left: 20px;
+    text-transform:capitalize;
+}
+
+.hero__promo p {
+    font-size: 16px;
+}
+
+.hero__promo .hero__promo-percent {
+    font-size: 33px;
+    font-weight:bold;
+    line-height: 70px;
+}
+
+.hero__promo .hero__promo-footnote {
+    margin-top: 12px;
+    font-size: 11px;
+    text-transform: none;
+}
+
+.header__mobile-content {
+    display: none;
+}
+
+@media screen and (max-width: 1160px) {
+    .hero__title h1 {
+        font-size: 32px;
+    }
+    .hero__title p {
+        font-size: 18px;
+    }
+    .hero__links .btn {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .hero__promo {
+        display: none;
+    }
+    .hero__title h1 {
+        font-size: 26px;
+    }
+    .hero__title p {
+        font-size: 16px;
+    }
+    .hero__links .btn {
+        font-size: 18px;
+    }
+
+    .header__burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 20px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 101;
+        padding: 0;
+        position: relative;
+    }
+
+    .header__burger span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: white;
+        transition: all 0.3s ease;
+    }
+
+    .header__burger.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .header__burger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .header__burger.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .header__nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: #3d236a;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        z-index: 100;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        transform: translateY(-20px);
+        padding: 144px 24px 24px 24px;
+        overflow-y: auto;
+    }
+
+    .header__nav.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .header__nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        width: 100%;
+        margin-bottom: 32px;
+    }
+
+    .header__nav a {
+        font-size: 24px;
+        font-family: 'Century Gothic', sans-serif;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .header__mobile-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        color: #fff;
+    }
+
+    .header__mobile-divider {
+        width: 100%;
+        height: 1px;
+        background-color: rgba(255, 255, 255, 0.3);
+        margin-bottom: 56px;
+    }
+
+    .header__mobile-contact-group {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        max-width: 275px;
+        margin-bottom: 32px;
+    }
+
+    .header__mobile-label {
+        font-size: 16px;
+        opacity: 0.8;
+    }
+
+    .header__mobile-link.large {
+        font-size: 26px;
+        color: #fff;
+        text-decoration: none;
+        text-transform: lowercase;
+    }
+
+    .header__mobile-name {
+        font-size: 25px;
+        line-height: 1.1;
+        max-width: 90%;
+    }
+
+    .header__mobile-details {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        font-size: 20px;
+    }
+
+    .header__mobile-details p {
+        font-size: 20px;
+    }
+
+    .header__mobile-details a {
+        font-size: 20px;
+        text-transform: none;
+        color: #fff;
+        text-decoration: none;
+        padding-bottom: 0;
+    }
+
+    .header__mobile-details a::after {
+        display: none;
+    }
+
+    .header__mobile-decor {
+        position: absolute;
+        bottom: 30%;
+        right: 32px;
+        width: 44px;
+        height: 41px;
+    }
+
+    .header__mobile-decor img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .header__burger.active {
+        z-index: 102;
+    }
+}
+@media screen and (max-width: 560px) {
+    .header {
+        margin-bottom: 35%;
+    }
+    .header .header__logo > img {
+        max-width: 115px;
+        width: 100%;
+    }
+    .header .header__logo > p {
+        padding: 4px 8px;
+        font-size: 14px;
+    }
+    .hero {
+        padding: 52px 0;
+    }
+    .hero .wrapper {
+        justify-content: flex-start;
+    }
+    .hero__title h1 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    .hero__title p {
+        font-size: 15px;
+        margin-bottom: 15%;
+    }
+    .hero__links {
+        gap:12px
+    }
+    .hero__links .btn {
+        font-size: 18px;
+    }
+    .hero__links .link {
+        max-width: 200px;
+    }
+
+    .header__mobile-decor {
+        right: 50%;
+        bottom: 32px;
+        translate: 50% 0;
+    }
+}

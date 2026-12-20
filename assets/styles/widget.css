@@ -1,0 +1,105 @@
+.promo-widget {
+    cursor: pointer;
+    position: absolute;
+    right: -210px;
+    bottom: 60px;
+    z-index: 20;
+    display: none; /* flex */
+    align-items: stretch;
+    height: 91px;
+    background-color: #3d236a;
+    border-radius: 8px 0 0 8px;
+    box-shadow: 0 4px 10px 0 rgba(0,0,0,0.3);
+    transition: right 0.2s ease-in-out;
+}
+
+.promo-widget.active {
+    right: 0;
+}
+
+.promo-widget__toggle {
+    position: relative;
+    width: 40px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3d236a;
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px 0 0 8px;
+}
+
+.promo-widget__arrow {
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid white;
+    border-right: 2px solid white;
+    transform: rotate(-135deg);
+    transition: transform 0.3s ease;
+}
+
+.promo-widget.active .promo-widget__arrow {
+    transform: rotate(45deg);
+}
+
+.promo-widget__text {
+    overflow: hidden;
+    max-width: 310px;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    color: #fff;
+    user-select: none;
+}
+
+.promo-widget__label {
+    font-size: 15px;
+    line-height: 1;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+}
+
+.promo-widget__value {
+    font-size: 47px;
+}
+
+.promo-widget__expandable p:first-child {
+    font-size: 15px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+.promo-widget__expandable p:last-child {
+    font-size: 12px;
+    line-height: 1.06;
+}
+
+@media screen and (max-width: 920px) {
+    .promo-widget {
+        display: flex;
+    }
+}
+@media screen and (max-width: 560px) {
+    .promo-widget {
+        height: 81px;
+        right: -220px;
+        bottom: 30px;
+    }
+    .promo-widget__text {
+        padding: 5px 16px;
+    }
+    .promo-widget__label {
+        font-size: 14px;
+    }
+    .promo-widget__value {
+        font-size: 44px;
+    }
+    .promo-widget__expandable p:first-child {
+        font-size: 14px;
+    }
+    .promo-widget__expandable p:last-child {
+        font-size: 11px;
+    }
+}

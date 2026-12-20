@@ -1,0 +1,262 @@
+.tariffs {
+    margin-top: 150px;
+    padding: 40px;
+    display: flex;
+    gap: 50px;
+    align-items: flex-end;
+}
+
+.tariffs h2 {
+    font-size: 29px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+.tariffs__main-content {
+    flex-grow: 1;
+}
+
+.tariffs__table {
+    position: relative;
+    overflow: hidden;
+    padding: 32px;
+    border: 1px solid rgba(65, 65, 65, 0.3);
+    border-radius: 0 20px 0 20px;
+}
+
+.tariff-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-height: 72px;
+    height: 72px;
+    border-bottom: 1px solid rgba(65, 65, 65, 0.3);
+}
+
+.tariff-item p {
+    line-height: 22px;
+    padding: 0 24px;
+}
+
+.tariff-item:last-child {
+    border-bottom: none;
+}
+
+.tariff-item p:first-child {
+    width: 528px;
+    padding-right: 20px;
+    font-size: 18px;
+}
+
+.tariff-item p:last-child {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 200px;
+    padding-left: 24px;
+    font-size: 22px;
+    font-weight: normal;
+    border-left: 1px solid rgba(65, 65, 65, 0.3);
+}
+
+.tariffs__promo {
+    width: 244px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.promo-card {
+    border-left: 1px solid #f64e03;
+    padding-left: 21px;
+    color: #f64e03;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.promo-card p {
+    margin: 0;
+    line-height: 1.1;
+}
+
+.promo-card p:nth-child(1) { /* Скидка */
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.promo-card__percent {
+    font-size: 49px;
+    font-weight: bold;
+    margin: 5px 0;
+    line-height: 1 !important;
+}
+
+.promo-card p:nth-child(3) {
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.promo-card__footnote {
+    font-size: 14px;
+    margin-top: auto;
+}
+
+.tariffs__info {
+    background: #3d236a;
+    color: white;
+    padding: 20px;
+    font-size: 16px;
+    border-radius: 10px 0 0 0;
+    height: 176px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tariffs__info p {
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.tariffs__info strong {
+    font-weight: bold;
+}
+
+@media screen and (max-width: 1160px) {
+    .tariffs {
+        gap: 32px;
+    }
+    .tariffs h2 {
+        font-size: 28px;
+    }
+    .tariffs__table {
+        padding: 24px 29px;
+    }
+    .tariff-item p {
+        line-height: 20px;
+    }
+    .tariff-item p:first-child {
+        width: 436px;
+        font-size: 16px;
+    }
+    .tariff-item p:last-child {
+        font-size: 20px;
+        width: 186px;
+    }
+}
+@media screen and (max-width: 920px) {
+    .tariffs {
+        display: block;
+        margin-top: 100px;
+    }
+    .tariffs h2 {
+        font-size: 20px;
+        margin-bottom: 28px;
+    }
+    .tariffs__table {
+        padding: 24px 19px;
+    }
+    .tariffs__promo {
+        margin-top: 32px;
+        width: 100%;
+        flex-direction: row-reverse;
+    }
+    .promo-card {
+        width: 244px;
+    }
+    .tariffs__info {
+        padding: 26px 20px;
+    }
+}
+
+@media screen and (max-width: 560px) {
+    .tariffs {
+        display: block;
+        margin-top: 70px;
+    }
+    .tariffs h2 {
+        font-size: 18px;
+        margin-bottom: 22px;
+    }
+    .tariffs__table {
+        padding: 20px;
+    }
+    .tariff-item {
+        max-height: unset;
+        height: auto;
+    }
+    .tariff-item p {
+        padding: 12px;
+        line-height: 20px;
+    }
+    .tariff-item p:first-child {
+        font-size: 16px;
+        max-width: 60%;
+        width: 100%;
+        padding: 12px;
+        border-right: 1px solid rgba(65, 65, 65, 0.3);
+    }
+    .tariff-item p:last-child {
+        max-width: 40%;
+        width: 100%;
+        font-size: 16px;
+        padding: 12px;
+        border: none;
+    }
+    .tariffs__promo {
+        flex-direction: column-reverse;
+        margin-top: 18px;
+        gap: 18px;
+    }
+    .promo-card {
+        width: 100%;
+        padding: 20px;
+        border: 1px solid #f64e03;
+        border-radius: 10px 0;
+    }
+    .promo-card p:nth-child(1) {
+        font-size: 15px;
+        margin: 0;
+    }
+    .promo-card__percent {
+        font-size: 47px;
+        margin-bottom: 5px !important;
+    }
+    .promo-card__footnote {
+        font-size: 12px;
+    }
+    .tariffs__info {
+        display: block;
+        height: auto;
+        padding: 24px 20px;
+        font-size: 18px;
+        border-radius: 10px 0;
+    }
+    .tariffs__info p {
+        margin: 0;
+    }
+    .tariffs__info p:first-child {
+        margin-bottom: 18px;
+    }
+}
+@media screen and (max-width: 374px) {
+    .tariff-item p {
+        line-height: 18px;
+    }
+    .tariff-item p:first-child {
+        font-size: 14px;
+    }
+    .tariff-item p:last-child {
+        font-size: 14px;
+    }
+    .tariffs__info {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,123 @@
+.manager-contact {
+    padding: 70px 0 100px;
+    position: relative;
+}
+
+.manager-contact h2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    color: var(--text-color);
+}
+
+.manager-contact a {
+    color: #414141;
+    text-decoration: none;
+}
+
+.manager-contact__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.manager-contact__col {
+    flex: 1;
+}
+
+.manager-contact__col:first-child {
+    max-width: 350px;
+}
+
+.manager-contact__label {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: var(--text-color);
+}
+
+.manager-contact__value {
+    font-size: 27px;
+    color: var(--text-color);
+    line-height: 1.2;
+}
+
+.manager-contact__name {
+    font-size: 27px;
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.manager-contact__details p {
+    font-size: 20px;
+    margin-bottom: 4px;
+    color: var(--text-color);
+}
+
+.manager-contact__decor {
+    position: absolute;
+    right: 0;
+    top: 80%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+.manager-contact__decor img {
+    width: 162px;
+    height: 152px;
+}
+
+@media screen and (max-width: 1160px) {
+    .manager-contact h2 {
+        font-size: 28px;
+    }
+    .manager-contact__col:first-child {
+        max-width: 300px;
+    }
+    .manager-contact__decor {
+        right: 32px;
+        top: 70%;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .manager-contact h2 {
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 560px) {
+    .manager-contact {
+        padding: 64px 0 170px;
+    }
+    .manager-contact h2 {
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+    .manager-contact__content {
+        display: block;
+    }
+    .manager-contact__col {
+        max-width: unset !important;
+        width: 100%;
+    }
+    .manager-contact__col:first-child {
+        margin-bottom: 14px;
+    }
+    .manager-contact__label {
+        margin-bottom: 8px;
+    }
+    .manager-contact__value {
+        font-size: 26px;
+    }
+    .manager-contact__name {
+        font-size: 25px;
+    }
+    .manager-contact__decor {
+        right: 16px;
+        bottom: 65px;
+    }
+    .manager-contact__decor img {
+        width: 192px;
+        height: 180px;
+    }
+}

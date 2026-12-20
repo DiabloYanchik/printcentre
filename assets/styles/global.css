@@ -1,0 +1,96 @@
+:root {
+    --text-color: #414141;
+    --accent-color: #ff6427;
+    --accent-hover-color: #fd3f18;
+    --primary-border-color: #3d236a;
+    --placeholder-color: #9a9a9a;
+    --secondary-bg-color: #ebc096;
+    --white-color: #fefefe;
+    --footer-text: #414141;
+    
+    /* Input States */
+    --input-focus-border: #3d236a;
+    --input-focus-text: #5a349d;
+    --input-error-border: #fe3c3c;
+    --input-error-text: #fe3c3c;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Century Gothic', sans-serif;
+    color: var(--text-color);
+    background-color: var(--white-color);
+    overflow-x: hidden;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+.wrapper {
+    position: relative;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+img {
+    display: block;
+}
+
+*, *:focus, *:active {
+    outline: none;
+}
+
+.float-btn {
+    position: fixed;
+    z-index: 1;
+    left: 50%;
+    bottom: -100%;
+    translate: -50% 0;
+    transition: bottom 0.5s ease-in-out;
+}
+
+.float-btn.active {
+    bottom: 50px;
+}
+
+.float-btn > .btn {
+    padding: 14px 32px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    background-color: var(--accent-color);
+    font-size: 24px;
+    color: var(--white-color);
+    white-space: nowrap;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.30);
+}
+
+@media (max-width: 1160px) {
+    .wrapper {
+        max-width: 100%;
+        padding: 0 32px;
+    }
+    .float-btn > .btn {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 560px) {
+    .wrapper {
+        padding: 0 16px;
+    }
+    .float-btn > .btn {
+        font-size: 18px;
+    }
+}

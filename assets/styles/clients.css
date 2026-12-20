@@ -1,0 +1,179 @@
+.clients {
+    margin-top: 125px;
+    padding: 20px;
+    background-color: rgb(247, 248, 249);
+}
+
+.clients h2, .advantages_title, .cycle__title {
+    font-size: 29px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    color: var(--text-color);
+}
+
+.clients__tags {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.clients__tags span {
+    flex: 1;
+    padding: 16px 32px;
+    font-size: 24px;
+    color: var(--primary-border-color);
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 0;
+    border: 1px solid var(--primary-border-color);
+}
+
+/* Specific border radius for tags from Figma */
+.clients__tags span:nth-child(1) { border-radius: 0 0 0 10px; }
+.clients__tags span:nth-child(2) { border-radius: 0 10px 0 0; }
+.clients__tags span:nth-child(3) { border-radius: 0 0 10px 0; }
+.clients__tags span:nth-child(4) { border-radius: 10px 0 0 0; }
+
+.clients__tags span:nth-child(5) { border-radius: 10px 0 0 0; }
+.clients__tags span:nth-child(6) { border-radius: 0 10px 0 0; }
+
+.clients__profit {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border: 1px solid #ff6427;
+    padding: 32px;
+    border-radius: 10px;
+}
+
+.clients__profit-icon img {
+    width: 101px;
+    height: 101px;
+}
+
+.clients__profit-content h3 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff6427;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.clients__profit-content p {
+    font-size: 24px;
+    color: #ff6427;
+    line-height: 1.2;
+}
+
+@media screen and (max-width: 1160px) {
+    .clients h2 {
+        font-size: 28px;
+        margin-bottom: 32px;
+    }
+    .clients__tags {
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+    .clients__tags span {
+        padding: 14px 28px;
+        font-size: 21px;
+    }
+    .clients__profit {
+        gap: 36px;
+    }
+    .clients__profit-icon img {
+        width: 90px;
+        height: 90px;
+    }
+    .clients__profit-content h3 {
+        font-size: 21px;
+    }
+    .clients__profit-content p {
+        font-size: 18px;
+    }
+}
+@media screen and (max-width: 920px) {
+    .clients {
+        margin-top: 100px;
+    }
+    .clients h2 {
+        font-size: 20px;
+        margin-top: 28px;
+    }
+    .clients__tags {
+        gap: 12px;
+    }
+    .clients__tags span {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+    .clients__profit {
+        gap: 32px;
+    }
+    .clients__profit-icon img {
+        width: 80px;
+        height: 80px;
+    }
+    .clients__profit-content h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 560px) {
+    .clients {
+        margin-top: 70px;
+    }
+    .clients h2 {
+        font-size: 18px;
+        margin-bottom: 22px;
+    }
+    .clients__tags {
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+    .clients__tags span {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+    .clients__tags span:nth-child(2),
+    .clients__tags span:nth-child(3),
+    .clients__tags span:nth-child(4),
+    .clients__tags span:nth-child(5) {
+        border-radius: 0;
+    }
+    .clients__tags span:nth-child(1) { border-radius: 10px 0 0 0; }
+    .clients__tags span:nth-child(2) { border-radius: 0 10px 0 0; }
+    .clients__tags span:nth-child(6) { border-radius: 0 0 10px 10px; }
+
+    .clients__profit {
+        gap: 28px;
+        padding: 32px 20px;
+    }
+    .clients__profit-content h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+    .clients__profit-content p {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 374px) {
+    .clients__tags span {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 340px) {
+    .clients__profit {
+        padding: 20px 16px;
+        gap: 24px;
+    }
+    .clients__profit-icon img {
+        width: 58px;
+        height: 58px;
+    }
+}
