@@ -1,0 +1,18 @@
+.advantage-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 12px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: transparent;
+}
+
+.advantage-card__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
